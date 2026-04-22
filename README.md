@@ -1,12 +1,13 @@
 # Multi-Object Detection and Tracking in Football Footage
 
+![Football Analysis Screenshot](screenshot.png)
+
 This project implements a computer vision pipeline to detect and track multiple objects (players, referees, and ball) in football video footage. Each detected object is assigned a unique ID that remains consistent across frames.
 
 The system is designed to handle real-world challenges such as occlusion, camera movement, and fast player motion.
 
 ---
 
-<<<<<<< HEAD
 ## Features
 
 ### Core Features
@@ -33,9 +34,6 @@ The system is designed to handle real-world challenges such as occlusion, camera
 ---
 
 ## Installation & Setup
-=======
-## 1. Installation Steps
->>>>>>> a39f051d64b601c7bbad58271fa1854614586b42
 
 ### Prerequisites
 - Python 3.8+
@@ -56,7 +54,7 @@ venv\Scripts\activate   # Windows
 
 # Install dependencies
 pip install -r requirements.txt
-````
+```
 
 ---
 
